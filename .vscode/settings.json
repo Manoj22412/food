@@ -1,0 +1,30 @@
+{
+    "netbeans.jdkhome": "c:\\Users\\ASUS\\.jdks\\ms-17.0.17",
+    "netbeans.project.jdkhome": "c:\\Users\\ASUS\\.jdks\\ms-17.0.17",
+    "java.jdt.ls.java.home": "c:\\Users\\ASUS\\.jdks\\ms-17.0.17",
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-17",
+            "path": "c:\\Users\\ASUS\\.jdks\\ms-17.0.17"
+        },
+        {
+            "name": "JavaSE-21",
+            "path": "C:\\Users\\ASUS\\.jdks\\ms-21.0.10"
+        },
+        {
+            "name": "JavaSE-25",
+            "path": "C:\\Users\\ASUS\\AppData\\Roaming\\Code\\User\\globalStorage\\pleiades.java-extension-pack-jdk\\java\\latest",
+            "default": true
+        }
+    ],
+    "terminal.integrated.env.windows": {
+        "JAVA_HOME": "c:\\Users\\ASUS\\.jdks\\ms-17.0.17",
+        "PATH": "c:\\Users\\ASUS\\.jdks\\ms-17.0.17\\bin;${env:PATH}"
+    },
+    "maven.terminal.customEnv": [
+        {
+            "environmentVariable": "JAVA_HOME",
+            "value": "c:\\Users\\ASUS\\.jdks\\ms-17.0.17"
+        }
+    ]
+}

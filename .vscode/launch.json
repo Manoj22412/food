@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-ZoshFoodApplication<zosh-food>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.zosh.ZoshFoodApplication",
+            "projectName": "zosh-food",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
